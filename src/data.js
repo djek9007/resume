@@ -13,7 +13,7 @@ export const personalInfo = {
     status: "Женат",
     socials: {
         facebook: "https://www.facebook.com/profile.php?id=100000821542946",
-        youtube: "https://www.youtube.com/@user-yt9ht4dk6c",
+        youtube: "https://youtube.com/@olzhasbekzhanov?si=SulrBQMTiVxCNgxq",
         instagram: "https://www.instagram.com/olzhponi/",
         whatsapp: "https://wa.me/77789171790",
         telegram: "https://t.me/djek9007"
