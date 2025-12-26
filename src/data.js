@@ -16,7 +16,8 @@ export const personalInfo = {
         youtube: "https://youtube.com/@olzhasbekzhanov?si=SulrBQMTiVxCNgxq",
         instagram: "https://www.instagram.com/olzhponi/",
         whatsapp: "https://wa.me/77789171790",
-        telegram: "https://t.me/djek9007"
+        telegram: "https://t.me/djek9007",
+        linkedin: "https://www.linkedin.com/in/olzhas-bekzhanov/"
     }
 };
 

@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Facebook, Youtube, Instagram, Phone, Send, Download } from 'lucide-react';
+import { Facebook, Youtube, Instagram, Phone, Send, Download, Linkedin } from 'lucide-react';
 
 const Sidebar = ({ personalInfo }) => {
 
@@ -62,6 +62,11 @@ const Sidebar = ({ personalInfo }) => {
                     {personalInfo.socials.telegram && (
                         <a href={personalInfo.socials.telegram} target="_blank" className="w-9 h-9 flex items-center justify-center bg-white/20 rounded-full hover:bg-white hover:text-primary transition-all duration-300 hover:scale-110">
                             <Send size={16} />
+                        </a>
+                    )}
+                    {personalInfo.socials.linkedin && (
+                        <a href={personalInfo.socials.linkedin} target="_blank" className="w-9 h-9 flex items-center justify-center bg-white/20 rounded-full hover:bg-white hover:text-primary transition-all duration-300 hover:scale-110">
+                            <Linkedin size={16} />
                         </a>
                     )}
                 </div>
